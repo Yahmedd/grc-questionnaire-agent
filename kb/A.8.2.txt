@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.2 Limiting and controlling admin rights
+Customers ask about: administrator accounts; privileged access management; separate admin accounts
+Status: Implemented
+Evidence: Privileged access register; admin accounts separate from daily accounts
+Owner: IT Lead
+Last reviewed: 2027-08-11
+Also answers: NIS2: Art. 21(2)(i); DORA: Art. 9; SOC 2: CC6.1; CC6.3

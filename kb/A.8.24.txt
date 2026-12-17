@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.24 Using encryption and managing keys
+Customers ask about: encryption at rest and in transit; TLS; AES; key management; cryptography
+Status: Implemented
+Evidence: Cryptography Standard; data encrypted at rest (AES-256) and in transit (TLS 1.2+)
+Owner: Security Officer
+Last reviewed: 2027-05-20
+Also answers: NIS2: Art. 21(2)(h); DORA: Art. 9; SOC 2: CC6.1; CC6.7

@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.14 Redundant systems to avoid a single point of failure
+Customers ask about: redundancy; multiple data centres or regions; high availability; failover
+Status: In progress
+Evidence: Second cloud region set up for the payment API; failover not yet tested
+Owner: IT Lead
+Last reviewed: 2027-10-20
+Also answers: NIS2: Art. 21(2)(c); DORA: Art. 11; Art. 12; SOC 2: A1.2
+ISO 27001 only partly covers: NIS2 Art. 21(2)(c); DORA Art. 11

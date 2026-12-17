@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.1 Securing laptops, phones and other user devices
+Customers ask about: laptop security; endpoint management; device encryption; remote wipe
+Status: Implemented
+Evidence: Laptop management: disk encryption; screen lock and remote wipe enforced
+Owner: IT Lead
+Last reviewed: 2027-07-14
+Also answers: NIS2: Art. 21(2)(g)

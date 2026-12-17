@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.21 Security of the hardware and software supply chain
+Customers ask about: ICT supply chain security; cloud and SaaS vendor reviews; SOC 2 reports from vendors
+Status: Implemented
+Evidence: Cloud and SaaS supplier review checklist; SOC 2 reports reviewed for tier-1 suppliers
+Owner: Security Officer
+Last reviewed: 2027-08-21
+Also answers: NIS2: Art. 21(2)(d); DORA: Art. 28; SOC 2: CC9.2
+ISO 27001 only partly covers: DORA Art. 28

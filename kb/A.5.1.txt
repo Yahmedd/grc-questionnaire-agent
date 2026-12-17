@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.1 Written security policies approved and shared with staff
+Customers ask about: security policy; policy approval by management or board; yearly policy review; policy documents
+Status: Implemented
+Evidence: Information Security Policy v1.2 approved by the management board; review date set for every June
+Owner: Security Officer
+Last reviewed: 2027-06-12
+Also answers: NIS2: Art. 20(1); Art. 21(1); Art. 21(2)(a); DORA: Art. 5; Art. 6; SOC 2: CC2.2; CC5.3
+ISO 27001 only partly covers: NIS2 Art. 20(1); DORA Art. 5; DORA Art. 6

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8 (technological controls) Technical security measures as a whole
+Customers ask about: overall technical security controls; Statement of Applicability
+Status: Implemented
+Evidence: Technological controls A.8.1 to A.8.34 tracked in the Statement of Applicability v1.3
+Owner: Security Officer
+Last reviewed: 2027-06-12
+Also answers: SOC 2: CC5.2

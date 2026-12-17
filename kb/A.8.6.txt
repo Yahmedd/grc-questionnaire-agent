@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.6 Making sure systems have enough capacity
+Customers ask about: capacity planning; performance and scaling monitoring
+Status: Implemented
+Evidence: Capacity monitoring dashboards with alerts on CPU; memory and storage
+Owner: IT Lead
+Last reviewed: 2027-07-01
+Also answers: SOC 2: A1.1

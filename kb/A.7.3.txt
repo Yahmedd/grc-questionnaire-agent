@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.3 Securing offices and rooms
+Customers ask about: securing offices and rooms
+Status: Implemented
+Evidence: Server room removed; office holds no production systems
+Owner: IT Lead
+Last reviewed: 2027-07-20
+Also answers: SOC 2: CC6.4

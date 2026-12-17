@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.7 Collecting and using information about current threats
+Customers ask about: threat intelligence; tracking new threats and attacker techniques
+Status: Implemented
+Evidence: Threat intelligence process; monthly threat summary shared with IT and developers
+Owner: Security Officer
+Last reviewed: 2027-09-30
+Also answers: DORA: Art. 45
+ISO 27001 only partly covers: DORA Art. 45

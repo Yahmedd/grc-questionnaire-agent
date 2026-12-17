@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.1 Physical boundaries around sensitive areas
+Customers ask about: physical security of offices and data centres; perimeter protection
+Status: Implemented
+Evidence: Office badge access; data-centre perimeter inherited from the cloud provider (SOC 2 report reviewed)
+Owner: IT Lead
+Last reviewed: 2027-08-21
+Also answers: SOC 2: CC6.4

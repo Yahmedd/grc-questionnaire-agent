@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.3 Restricting access to data to the people who need it
+Customers ask about: restricting access to customer data; need-to-know access in the application
+Status: Implemented
+Evidence: Access to customer data limited by role in the payment platform; access logged
+Owner: CTO
+Last reviewed: 2027-08-11
+Also answers: SOC 2: CC6.1

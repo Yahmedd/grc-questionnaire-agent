@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.18 Granting, reviewing and removing access rights
+Customers ask about: access reviews; recertification of user permissions; how often access rights are checked; removing unneeded access
+Status: Implemented
+Evidence: Joiner-mover-leaver procedure; quarterly access review reports (last: Q3 2027)
+Owner: IT Lead
+Last reviewed: 2027-10-03
+Also answers: NIS2: Art. 21(2)(i); SOC 2: CC6.2; CC6.3

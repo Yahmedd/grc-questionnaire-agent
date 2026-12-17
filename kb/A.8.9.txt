@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.9 Secure, documented system configurations
+Customers ask about: configuration management; secure baselines; hardening standards
+Status: Implemented
+Evidence: Configuration baselines for servers and laptops; drift checks monthly
+Owner: IT Lead
+Last reviewed: 2027-08-30
+Also answers: NIS2: Art. 21(2)(g); SOC 2: CC7.1

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.36 Checking that security policies and rules are followed
+Customers ask about: internal compliance checks against policies
+Status: Implemented
+Evidence: Monthly compliance checks against policies; results in management review
+Owner: Security Officer
+Last reviewed: 2027-10-01
+Also answers: NIS2: Art. 21(2)(f); SOC 2: CC4.1

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.3 No single person controls a sensitive task end to end
+Customers ask about: segregation of duties; four-eyes principle; second approver for sensitive changes
+Status: Implemented
+Evidence: Segregation of duties matrix; production deploys need a second approver
+Owner: CTO
+Last reviewed: 2027-06-19
+Also answers: SOC 2: CC1.3; CC6.3

@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.27 Secure design principles for systems
+Customers ask about: secure architecture reviews; security by design
+Status: Implemented
+Evidence: Architecture review checklist for new services
+Owner: CTO
+Last reviewed: 2027-06-19
+Also answers: NIS2: Art. 21(2)(e); SOC 2: CC8.1
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e)

@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.2 Who is responsible for what in security
+Customers ask about: security officer; CISO or security lead; who is accountable or responsible for security; security roles
+Status: Implemented
+Evidence: Security RACI matrix v1.1 and appointment letter naming the Security Officer
+Owner: CEO
+Last reviewed: 2027-03-02
+Also answers: NIS2: Art. 20(1); DORA: Art. 5; SOC 2: CC1.3
+ISO 27001 only partly covers: NIS2 Art. 20(1); DORA Art. 5

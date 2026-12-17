@@ -1,0 +1,16 @@
+id,question,expected_control
+H01,Who in your company is responsible for security decisions?,A.5.2
+H02,Has your board signed off your security policy?,A.5.1
+H03,Can you list the systems that will store our information?,A.5.9
+H04,Do staff need a second factor to log in?,A.8.5
+H05,Are admin accounts separate from normal user accounts?,A.8.2
+H06,Do you remove access when an employee leaves?,A.6.5|A.5.18
+H07,What encryption do you use for stored data?,A.8.24
+H08,What happens when you detect a security breach?,A.5.26|A.5.24
+H09,Do you scan your systems for vulnerabilities and how fast do you fix critical ones?,A.8.8
+H10,Do you keep security logs and for how long?,A.8.15
+H11,Do you run your service in more than one data centre or region?,A.8.14
+H12,Do you check the security of your subcontractors before working with them?,A.5.19|A.5.21
+H13,Do employees sign a confidentiality agreement?,A.6.2
+H14,Has an outside auditor checked your security in the last year?,A.5.35
+H15,Do you delete our data when the contract ends?,A.8.10

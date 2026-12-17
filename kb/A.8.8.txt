@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.8 Finding and fixing technical vulnerabilities (patching)
+Customers ask about: vulnerability scanning; patch management; time to fix critical vulnerabilities
+Status: Implemented
+Evidence: Vulnerability Management Procedure with fix deadlines by severity; weekly scan reports
+Owner: Security Officer
+Last reviewed: 2027-10-12
+Also answers: NIS2: Art. 21(2)(e); DORA: Art. 9; Art. 24-25; SOC 2: CC7.1
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e); DORA Art. 24-25

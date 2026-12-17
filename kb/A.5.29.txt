@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.29 Keeping security in place during a crisis or outage
+Customers ask about: security during a crisis or disruption; business continuity plan
+Status: Implemented
+Evidence: Business Continuity Plan covering security during disruption
+Owner: COO
+Last reviewed: 2027-06-25
+Also answers: NIS2: Art. 21(2)(c); Art. 21(2)(j); DORA: Art. 11; Art. 13-14; SOC 2: CC7.5; CC9.1
+ISO 27001 only partly covers: NIS2 Art. 21(2)(c); NIS2 Art. 21(2)(j); DORA Art. 11; DORA Art. 13-14; SOC 2 CC9.1

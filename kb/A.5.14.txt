@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.14 Rules for sending or sharing data inside and outside the company
+Customers ask about: secure data transfer; sharing files with customers; transfer encryption
+Status: Implemented
+Evidence: Information Transfer Procedure; TLS 1.2+ enforced on all customer-facing endpoints
+Owner: IT Lead
+Last reviewed: 2027-05-20
+Also answers: NIS2: Art. 21(2)(j); SOC 2: CC2.3; CC6.7
+ISO 27001 only partly covers: NIS2 Art. 21(2)(j); SOC 2 CC2.3

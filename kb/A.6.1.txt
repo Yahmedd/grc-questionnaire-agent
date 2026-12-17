@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.6.1 Background checks before hiring
+Customers ask about: background checks on employees; screening new hires
+Status: Implemented
+Evidence: Background check procedure for new hires (proportionate to role)
+Owner: HR Lead
+Last reviewed: 2027-03-15
+Also answers: NIS2: Art. 21(2)(i); SOC 2: CC1.4

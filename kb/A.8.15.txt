@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.15 Recording events in logs
+Customers ask about: security logging; log retention period; audit logs
+Status: Implemented
+Evidence: Central log platform; 12-month retention for security logs
+Owner: IT Lead
+Last reviewed: 2027-07-01
+Also answers: DORA: Art. 10; SOC 2: CC7.2

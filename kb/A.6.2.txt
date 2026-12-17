@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.6.2 Security duties written in employment contracts
+Customers ask about: employment contracts security clauses; confidentiality or non-disclosure agreements signed by staff
+Status: Implemented
+Evidence: Employment contract security clauses and confidentiality agreement
+Owner: HR Lead
+Last reviewed: 2027-03-15
+Also answers: NIS2: Art. 21(2)(i); SOC 2: CC1.4

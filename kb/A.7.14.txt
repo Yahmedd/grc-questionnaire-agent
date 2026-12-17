@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.14 Wiping or destroying equipment before disposal or reuse
+Customers ask about: secure disposal of laptops and disks; wiping equipment
+Status: Implemented
+Evidence: Device wipe procedure and disposal certificates from the recycling supplier
+Owner: IT Lead
+Last reviewed: 2027-09-12
+Also answers: SOC 2: CC6.5; C1.2

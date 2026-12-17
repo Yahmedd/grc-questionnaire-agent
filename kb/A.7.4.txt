@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.4 Watching premises (alarms, cameras)
+Customers ask about: CCTV and alarm monitoring
+Status: Implemented
+Evidence: Office alarm and CCTV at entrances; cloud data-centre monitoring inherited from the provider
+Owner: Office Manager
+Last reviewed: 2027-07-20
+Also answers: SOC 2: CC6.4

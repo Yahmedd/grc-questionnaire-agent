@@ -1,0 +1,21 @@
+id,question,expected_control
+Q01,Do you have an information security policy approved by management and reviewed at least yearly?,A.5.1
+Q02,Is there a named person accountable for information security?,A.5.2
+Q03,Do you keep an inventory of your information assets with owners?,A.5.9
+Q04,Is multi-factor authentication enforced for all employees?,A.8.5
+Q05,How do you manage privileged or administrator access?,A.8.2
+Q06,How often do you review user access rights?,A.5.18
+Q07,Is customer data encrypted at rest and in transit?,A.8.24
+Q08,Do you have a documented incident response process?,A.5.24|A.5.26
+Q09,Within what time will you notify us of a security incident affecting our data?,A.5.24|A.5.26|A.5.20
+Q10,How do you manage technical vulnerabilities and patching?,A.8.8
+Q11,Do you perform penetration tests?,A.8.29
+Q12,How often do you test restoring your backups?,A.8.13
+Q13,Do you have a business continuity and disaster recovery plan that is tested?,A.5.30|A.5.29
+Q14,Do you have an exit strategy for your cloud providers?,A.5.23
+Q15,How do you assess the security of your own suppliers?,A.5.19|A.5.21|A.5.22
+Q16,Do you provide security awareness training to all staff?,A.6.3
+Q17,Do you have a secure coding standard for developers?,A.8.28
+Q18,Are development test and production environments separated?,A.8.31
+Q19,Do you mask or anonymise customer data used in testing?,A.8.11
+Q20,Is your security programme reviewed by an independent party?,A.5.35

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.16 Managing user identities from creation to removal
+Customers ask about: user identities; one named account per person; shared accounts
+Status: Implemented
+Evidence: Identity lifecycle in the identity provider; one named account per person
+Owner: IT Lead
+Last reviewed: 2027-06-01
+Also answers: SOC 2: CC6.2

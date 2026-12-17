@@ -1,0 +1,16 @@
+id,question,expected_control
+F01,Do your engineers get training on writing secure code?,A.8.28
+F02,Is there a formal process to approve changes before they go live?,A.8.32
+F03,Do you use firewalls to separate your environments?,A.8.20|A.8.22
+F04,How do you protect laptops if they are lost or stolen?,A.8.1
+F05,Do you run antivirus on company devices?,A.8.7
+F06,Can you restore our data if your main site goes down?,A.8.13|A.5.30|A.8.14
+F07,Do you know which regulations apply to your service?,A.5.31
+F08,Are visitors escorted in your offices?,A.7.2
+F09,How do you dispose of old hard drives?,A.7.14
+F10,Do you process personal data in line with GDPR?,A.5.34
+F11,Who approves the security strategy and budget?,A.5.4
+F12,Are security events from your systems collected centrally?,A.8.15|A.8.16
+F13,Do you review the security of new features before release?,A.8.26|A.8.27|A.8.25
+F14,Do you check criminal records or references before hiring?,A.6.1
+F15,What do you do to learn from past security incidents?,A.5.27

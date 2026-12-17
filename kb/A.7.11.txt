@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.11 Power, cooling and other utilities
+Customers ask about: power supply and UPS; supporting utilities
+Status: Implemented
+Evidence: Office UPS for network equipment; supporting utilities in data centres inherited from the provider
+Owner: IT Lead
+Last reviewed: 2027-08-21
+Also answers: SOC 2: A1.2

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.15 Rules for who can access what, based on need
+Customers ask about: access control policy; least privilege principle; role-based access
+Status: Implemented
+Evidence: Access Control Policy v1.1 (least privilege; role-based access)
+Owner: Security Officer
+Last reviewed: 2027-05-02
+Also answers: NIS2: Art. 21(2)(i); DORA: Art. 9; SOC 2: CC6.1

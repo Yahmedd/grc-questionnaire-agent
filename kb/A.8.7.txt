@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.7 Protection against malware
+Customers ask about: antivirus; anti-malware; endpoint protection
+Status: Implemented
+Evidence: Endpoint protection deployed on all laptops; managed centrally
+Owner: IT Lead
+Last reviewed: 2027-07-14
+Also answers: NIS2: Art. 21(2)(g); SOC 2: CC6.8

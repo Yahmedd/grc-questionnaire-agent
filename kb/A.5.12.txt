@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.12 Sorting data by sensitivity level
+Customers ask about: data classification levels; confidential and public data handling
+Status: Implemented
+Evidence: Information Classification Standard v1.0 (4 levels) and labelling guide
+Owner: Security Officer
+Last reviewed: 2027-04-18
+Also answers: DORA: Art. 8; SOC 2: C1.1
+ISO 27001 only partly covers: DORA Art. 8

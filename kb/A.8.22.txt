@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.22 Separating networks into zones
+Customers ask about: segregation of networks; separate VPC or network per environment
+Status: Implemented
+Evidence: Network segmentation (see A.8.20); separate VPC per environment
+Owner: IT Lead
+Last reviewed: 2027-06-08
+Also answers: SOC 2: CC6.6

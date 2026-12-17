@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.29 Security testing before release
+Customers ask about: penetration testing; pentests; security testing in CI; SAST and dependency scanning
+Status: Implemented
+Evidence: CI pipeline security gates (SAST; dependency scan; secret scan); yearly penetration test
+Owner: CTO
+Last reviewed: 2027-09-09
+Also answers: NIS2: Art. 21(2)(e); DORA: Art. 24-25; Art. 26-27; SOC 2: CC8.1; PI1.1-PI1.5
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e); DORA Art. 24-25; DORA Art. 26-27; SOC 2 PI1.1-PI1.5

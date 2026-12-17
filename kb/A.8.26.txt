@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.26 Security requirements for applications
+Customers ask about: security requirements for new features; application security requirements
+Status: Implemented
+Evidence: Security requirements checklist in every new feature ticket
+Owner: CTO
+Last reviewed: 2027-06-19
+Also answers: NIS2: Art. 21(2)(e)
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e)

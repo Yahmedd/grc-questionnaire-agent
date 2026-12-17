@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.35 Independent review or audit of security
+Customers ask about: independent security review; external audit; internal audit by a third party; certification audit
+Status: Implemented
+Evidence: Internal audit report 2027 by an independent consultant
+Owner: CEO
+Last reviewed: 2027-09-22
+Also answers: NIS2: Art. 21(2)(f); DORA: Art. 24-25; SOC 2: CC4.1
+ISO 27001 only partly covers: DORA Art. 24-25

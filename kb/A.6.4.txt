@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.6.4 Consequences for breaking security rules
+Customers ask about: disciplinary process for security violations
+Status: Implemented
+Evidence: Disciplinary process for security breaches in the staff handbook
+Owner: HR Lead
+Last reviewed: 2027-03-15
+Also answers: SOC 2: CC1.1; CC1.5
+ISO 27001 only partly covers: SOC 2 CC1.1

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.31 Keeping development, test and production apart
+Customers ask about: separate development test and production environments
+Status: Implemented
+Evidence: Separate development; staging and production environments with separate accounts
+Owner: CTO
+Last reviewed: 2027-06-08
+Also answers: SOC 2: CC8.1

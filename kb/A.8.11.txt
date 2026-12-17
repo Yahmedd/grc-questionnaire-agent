@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.11 Hiding or anonymising sensitive data (masking)
+Customers ask about: data masking; anonymised or pseudonymised test data; production data in test environments
+Status: In progress
+Evidence: Masking of customer data in the staging environment covers 2 of 3 databases
+Owner: CTO
+Last reviewed: 2027-10-14
+Also answers: SOC 2: C1.1

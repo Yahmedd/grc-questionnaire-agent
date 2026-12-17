@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.9 List of assets (data, systems, devices) with an owner for each
+Customers ask about: asset inventory; list of systems and data; asset owners; where information is stored
+Status: Implemented
+Evidence: Asset inventory (CMDB export) with owner and criticality for each asset
+Owner: IT Lead
+Last reviewed: 2027-09-05
+Also answers: NIS2: Art. 21(2)(i); DORA: Art. 8
+ISO 27001 only partly covers: DORA Art. 8

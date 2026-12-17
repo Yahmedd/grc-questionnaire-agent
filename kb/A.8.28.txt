@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.28 Writing secure code
+Customers ask about: secure coding standard; secure coding guidelines; developer secure coding training
+Status: Missing
+Evidence: No secure coding standard yet; planned with the developer training in 2028
+Owner: CTO
+Last reviewed: never
+Also answers: NIS2: Art. 21(2)(e); SOC 2: PI1.1-PI1.5
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e); SOC 2 PI1.1-PI1.5

@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.5 Strong login methods (MFA, passwords, keys)
+Customers ask about: MFA; multi-factor or two-factor authentication; second factor at login; strong authentication
+Status: Implemented
+Evidence: MFA enforced through the identity provider for all staff and admin access
+Owner: IT Lead
+Last reviewed: 2027-06-01
+Also answers: NIS2: Art. 21(2)(j); DORA: Art. 9; SOC 2: CC6.1
+ISO 27001 only partly covers: NIS2 Art. 21(2)(j)

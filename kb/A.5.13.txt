@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.13 Marking documents and data with their sensitivity level
+Customers ask about: labelling of documents; marking confidential information
+Status: Implemented
+Evidence: Labelling rules in the classification guide; document templates carry the label
+Owner: Security Officer
+Last reviewed: 2027-04-18
+Also answers: SOC 2: C1.1

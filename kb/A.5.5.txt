@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.5 Known contacts at regulators and authorities (police, data protection, CERT)
+Customers ask about: contacts with regulators; reporting to authorities; national CSIRT and supervisor contacts
+Status: Implemented
+Evidence: Contact list for authorities (national CSIRT; financial supervisor; data protection authority)
+Owner: Security Officer
+Last reviewed: 2027-04-30
+Also answers: SOC 2: CC2.3
+ISO 27001 only partly covers: SOC 2 CC2.3

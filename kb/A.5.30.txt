@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.30 IT ready to keep the business running after a disruption
+Customers ask about: disaster recovery; RTO and RPO; failover tests; continuity testing
+Status: In progress
+Evidence: ICT continuity plan with RTO and RPO per service; first failover test planned for Q1 2028
+Owner: IT Lead
+Last reviewed: 2027-10-20
+Also answers: NIS2: Art. 21(2)(c); DORA: Art. 11; SOC 2: CC9.1; A1.3
+ISO 27001 only partly covers: NIS2 Art. 21(2)(c); DORA Art. 11; SOC 2 CC9.1

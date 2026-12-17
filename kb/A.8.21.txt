@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.21 Security of network services (firewalls, VPN, providers)
+Customers ask about: security of network services; firewall rule reviews
+Status: Implemented
+Evidence: Network service security: managed firewall rules reviewed quarterly
+Owner: IT Lead
+Last reviewed: 2027-09-29
+Also answers: SOC 2: CC6.6

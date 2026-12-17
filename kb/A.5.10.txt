@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.10 Rules on how staff may use company data and equipment
+Customers ask about: acceptable use rules for staff; use of company equipment and data
+Status: Implemented
+Evidence: Acceptable Use Policy signed by all staff at onboarding
+Owner: HR Lead
+Last reviewed: 2027-03-15
+Also answers: NIS2: Art. 21(2)(i)

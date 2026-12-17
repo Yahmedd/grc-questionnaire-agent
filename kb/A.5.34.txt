@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.34 Protecting personal data and privacy (GDPR)
+Customers ask about: privacy; personal data protection; GDPR; data protection officer; DPIA
+Status: Implemented
+Evidence: Privacy notice; records of processing; DPIA for the payment API
+Owner: Data Protection Officer
+Last reviewed: 2027-05-11
+Also answers: SOC 2: P1-P8
+ISO 27001 only partly covers: SOC 2 P1-P8

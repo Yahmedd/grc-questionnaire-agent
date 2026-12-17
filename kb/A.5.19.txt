@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.19 Managing security risks from suppliers
+Customers ask about: supplier security policy; third-party risk management; vetting vendors before onboarding
+Status: Implemented
+Evidence: Supplier Security Policy with tiering by critical or important function
+Owner: Procurement Lead
+Last reviewed: 2027-02-14
+Also answers: NIS2: Art. 21(2)(d); DORA: Art. 28; SOC 2: CC9.2
+ISO 27001 only partly covers: DORA Art. 28

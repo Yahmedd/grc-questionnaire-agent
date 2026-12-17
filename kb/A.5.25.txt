@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.25 Deciding whether a security event is an incident
+Customers ask about: incident triage; severity classification; deciding if an event is an incident
+Status: Implemented
+Evidence: Incident triage matrix; severity criteria aligned with DORA major-incident thresholds
+Owner: Security Officer
+Last reviewed: 2027-04-30
+Also answers: NIS2: Art. 21(2)(b); DORA: Art. 17; Art. 18; SOC 2: CC7.3
+ISO 27001 only partly covers: NIS2 Art. 21(2)(b); DORA Art. 18

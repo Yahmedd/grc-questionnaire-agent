@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.20 Securing networks
+Customers ask about: network security; firewalls; network segmentation
+Status: Implemented
+Evidence: Network segmentation between production; staging and office networks
+Owner: IT Lead
+Last reviewed: 2027-06-08
+Also answers: DORA: Art. 9; SOC 2: CC6.6

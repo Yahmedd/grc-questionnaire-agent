@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.24 Getting ready to handle security incidents (plan, roles)
+Customers ask about: incident response plan; incident management process; roles during incidents; customer incident notification
+Status: Implemented
+Evidence: Incident Management Procedure v1.1 with roles and severity levels
+Owner: Security Officer
+Last reviewed: 2027-04-30
+Also answers: NIS2: Art. 21(2)(b); Art. 23(1)-(4); DORA: Art. 17; Art. 19; SOC 2: CC7.4
+ISO 27001 only partly covers: NIS2 Art. 21(2)(b); NIS2 Art. 23(1)-(4); DORA Art. 19

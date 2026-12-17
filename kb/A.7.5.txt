@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.5 Protection against fire, flood and other physical threats
+Customers ask about: protection against fire flood and environmental threats
+Status: Implemented
+Evidence: Cloud provider multi-zone hosting for environmental threats (provider SOC 2 report)
+Owner: IT Lead
+Last reviewed: 2027-08-21
+Also answers: SOC 2: A1.2

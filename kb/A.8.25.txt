@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.25 Security built into every step of development
+Customers ask about: secure development lifecycle; SDLC security
+Status: Implemented
+Evidence: Secure Development Policy covering the whole development lifecycle
+Owner: CTO
+Last reviewed: 2027-04-22
+Also answers: NIS2: Art. 21(2)(e); SOC 2: CC8.1
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e)

@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.19 Controlling software installed on production systems
+Customers ask about: software installation restrictions; approved software list
+Status: Implemented
+Evidence: Software installation restricted to an approved catalogue on managed laptops
+Owner: IT Lead
+Last reviewed: 2027-05-17
+Also answers: NIS2: Art. 21(2)(g); SOC 2: CC6.8

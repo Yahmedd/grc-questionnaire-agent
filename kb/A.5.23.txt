@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.23 Security of cloud services used by the company
+Customers ask about: cloud security; cloud provider exit plan; leaving or switching cloud providers; cloud concentration risk
+Status: In progress
+Evidence: Cloud Use Standard approved; exit plan for the main cloud provider drafted but not yet tested
+Owner: IT Lead
+Last reviewed: 2027-10-10
+Also answers: NIS2: Art. 21(2)(d); DORA: Art. 28; Art. 30
+ISO 27001 only partly covers: DORA Art. 28; DORA Art. 30

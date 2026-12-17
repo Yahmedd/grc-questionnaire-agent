@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.23 Filtering access to websites
+Customers ask about: web filtering; DNS filtering; blocking malicious websites
+Status: Implemented
+Evidence: DNS filtering on managed laptops; malicious category blocking
+Owner: IT Lead
+Last reviewed: 2027-05-17
+Also answers: SOC 2: CC6.6

@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.31 Knowing the laws, regulations and contract terms that apply
+Customers ask about: legal and regulatory requirements; compliance obligations register; DORA GDPR PSD2
+Status: Implemented
+Evidence: Register of legal and regulatory requirements (DORA; GDPR; PSD2) reviewed by Legal
+Owner: Legal Counsel
+Last reviewed: 2027-05-11
+Also answers: NIS2: Art. 23(1)-(4); Art. 21 + national law; DORA: Art. 19
+ISO 27001 only partly covers: NIS2 Art. 23(1)-(4); NIS2 Art. 21 + national law; DORA Art. 19

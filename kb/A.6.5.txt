@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.6.5 Security duties that continue after someone leaves or changes role
+Customers ask about: leavers process; revoking access when employees leave; returning equipment
+Status: Implemented
+Evidence: Offboarding checklist covering access removal and return of equipment
+Owner: HR Lead
+Last reviewed: 2027-10-03
+Also answers: NIS2: Art. 21(2)(i)

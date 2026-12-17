@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.2 Controlling who enters buildings and rooms
+Customers ask about: building access control; visitor management; badges
+Status: Implemented
+Evidence: Badge entry logs; visitor sign-in and escort rule
+Owner: Office Manager
+Last reviewed: 2027-07-20
+Also answers: SOC 2: CC6.4

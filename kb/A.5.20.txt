@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.20 Security clauses in supplier contracts
+Customers ask about: security clauses in supplier contracts; audit rights; breach notice terms with suppliers
+Status: Implemented
+Evidence: Security addendum template (audit rights; breach notice within 24h; exit clauses) signed with all tier-1 suppliers
+Owner: Legal Counsel
+Last reviewed: 2027-07-09
+Also answers: NIS2: Art. 21(2)(d); Art. 21(2)(e); DORA: Art. 28; Art. 30; SOC 2: CC9.2
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e); DORA Art. 28; DORA Art. 30

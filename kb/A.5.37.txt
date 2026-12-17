@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.37 Written procedures for running systems
+Customers ask about: operating procedures; documented runbooks
+Status: Implemented
+Evidence: Documented operating procedures for backups; deployments and on-call
+Owner: IT Lead
+Last reviewed: 2027-08-16
+Also answers: SOC 2: CC5.3

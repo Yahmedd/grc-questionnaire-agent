@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.10 Deleting data when it is no longer needed
+Customers ask about: data deletion; data retention; deleting customer data at contract end
+Status: Implemented
+Evidence: Data retention schedule; automated deletion of expired transaction data
+Owner: Data Protection Officer
+Last reviewed: 2027-06-30
+Also answers: SOC 2: CC6.5; C1.2

@@ -1,0 +1,75 @@
+annex_a_control,customers_ask_about
+A.5.1,security policy; policy approval by management or board; yearly policy review; policy documents
+A.5.2,security officer; CISO or security lead; who is accountable or responsible for security; security roles
+A.5.3,segregation of duties; four-eyes principle; second approver for sensitive changes
+A.5.4,management commitment; leadership oversight of security; security budget and strategy
+A.5.5,contacts with regulators; reporting to authorities; national CSIRT and supervisor contacts
+A.5.6,industry threat-sharing groups; security community membership
+A.5.7,threat intelligence; tracking new threats and attacker techniques
+A.5.9,asset inventory; list of systems and data; asset owners; where information is stored
+A.5.10,acceptable use rules for staff; use of company equipment and data
+A.5.12,data classification levels; confidential and public data handling
+A.5.13,labelling of documents; marking confidential information
+A.5.14,secure data transfer; sharing files with customers; transfer encryption
+A.5.15,access control policy; least privilege principle; role-based access
+A.5.16,user identities; one named account per person; shared accounts
+A.5.18,access reviews; recertification of user permissions; how often access rights are checked; removing unneeded access
+A.5.19,supplier security policy; third-party risk management; vetting vendors before onboarding
+A.5.20,security clauses in supplier contracts; audit rights; breach notice terms with suppliers
+A.5.21,ICT supply chain security; cloud and SaaS vendor reviews; SOC 2 reports from vendors
+A.5.22,ongoing supplier monitoring; yearly supplier reassessment
+A.5.23,cloud security; cloud provider exit plan; leaving or switching cloud providers; cloud concentration risk
+A.5.24,incident response plan; incident management process; roles during incidents; customer incident notification
+A.5.25,incident triage; severity classification; deciding if an event is an incident
+A.5.26,handling a breach; incident response playbooks; containing and recovering from attacks
+A.5.27,lessons learned after incidents; post-incident review
+A.5.28,forensic evidence collection; preserving logs for investigations
+A.5.29,security during a crisis or disruption; business continuity plan
+A.5.30,disaster recovery; RTO and RPO; failover tests; continuity testing
+A.5.31,legal and regulatory requirements; compliance obligations register; DORA GDPR PSD2
+A.5.34,privacy; personal data protection; GDPR; data protection officer; DPIA
+A.5.35,independent security review; external audit; internal audit by a third party; certification audit
+A.5.36,internal compliance checks against policies
+A.5.37,operating procedures; documented runbooks
+A.6.1,background checks on employees; screening new hires
+A.6.2,employment contracts security clauses; confidentiality or non-disclosure agreements signed by staff
+A.6.3,security awareness training; phishing training; staff education; training completion
+A.6.4,disciplinary process for security violations
+A.6.5,leavers process; revoking access when employees leave; returning equipment
+A.6.8,how staff report suspicious events; internal security reporting channel
+A.7.1,physical security of offices and data centres; perimeter protection
+A.7.2,building access control; visitor management; badges
+A.7.3,securing offices and rooms
+A.7.4,CCTV and alarm monitoring
+A.7.5,protection against fire flood and environmental threats
+A.7.10,USB and removable media; storage media handling
+A.7.11,power supply and UPS; supporting utilities
+A.7.14,secure disposal of laptops and disks; wiping equipment
+A.8.1,laptop security; endpoint management; device encryption; remote wipe
+A.8.2,administrator accounts; privileged access management; separate admin accounts
+A.8.3,restricting access to customer data; need-to-know access in the application
+A.8.5,MFA; multi-factor or two-factor authentication; second factor at login; strong authentication
+A.8.6,capacity planning; performance and scaling monitoring
+A.8.7,antivirus; anti-malware; endpoint protection
+A.8.8,vulnerability scanning; patch management; time to fix critical vulnerabilities
+A.8.9,configuration management; secure baselines; hardening standards
+A.8.10,data deletion; data retention; deleting customer data at contract end
+A.8.11,data masking; anonymised or pseudonymised test data; production data in test environments
+A.8.13,backups; backup encryption; restore tests; how often backups are tested
+A.8.14,redundancy; multiple data centres or regions; high availability; failover
+A.8.15,security logging; log retention period; audit logs
+A.8.16,security monitoring; alerting on suspicious activity; SOC or on-call
+A.8.19,software installation restrictions; approved software list
+A.8.20,network security; firewalls; network segmentation
+A.8.21,security of network services; firewall rule reviews
+A.8.22,segregation of networks; separate VPC or network per environment
+A.8.23,web filtering; DNS filtering; blocking malicious websites
+A.8.24,encryption at rest and in transit; TLS; AES; key management; cryptography
+A.8.25,secure development lifecycle; SDLC security
+A.8.26,security requirements for new features; application security requirements
+A.8.27,secure architecture reviews; security by design
+A.8.28,secure coding standard; secure coding guidelines; developer secure coding training
+A.8.29,penetration testing; pentests; security testing in CI; SAST and dependency scanning
+A.8.31,separate development test and production environments
+A.8.32,change management; approval of changes to production
+A.8 (technological controls),overall technical security controls; Statement of Applicability

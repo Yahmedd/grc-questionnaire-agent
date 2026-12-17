@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.32 Controlling changes to systems
+Customers ask about: change management; approval of changes to production
+Status: Implemented
+Evidence: Change Management Procedure; changes approved in the ticketing tool
+Owner: CTO
+Last reviewed: 2027-08-16
+Also answers: NIS2: Art. 21(2)(e); DORA: Art. 9; SOC 2: CC8.1
+ISO 27001 only partly covers: NIS2 Art. 21(2)(e)

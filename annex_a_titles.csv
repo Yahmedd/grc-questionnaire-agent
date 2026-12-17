@@ -1,0 +1,75 @@
+annex_a_control,title
+A.5.1,Written security policies approved and shared with staff
+A.5.2,Who is responsible for what in security
+A.5.3,No single person controls a sensitive task end to end
+A.5.4,Managers make sure staff follow the security rules
+A.5.5,"Known contacts at regulators and authorities (police, data protection, CERT)"
+A.5.6,Staying in touch with security communities and forums
+A.5.7,Collecting and using information about current threats
+A.5.9,"List of assets (data, systems, devices) with an owner for each"
+A.5.10,Rules on how staff may use company data and equipment
+A.5.12,Sorting data by sensitivity level
+A.5.13,Marking documents and data with their sensitivity level
+A.5.14,Rules for sending or sharing data inside and outside the company
+A.5.15,"Rules for who can access what, based on need"
+A.5.16,Managing user identities from creation to removal
+A.5.18,"Granting, reviewing and removing access rights"
+A.5.19,Managing security risks from suppliers
+A.5.20,Security clauses in supplier contracts
+A.5.21,Security of the hardware and software supply chain
+A.5.22,Checking suppliers over time and handling changes to their service
+A.5.23,Security of cloud services used by the company
+A.5.24,"Getting ready to handle security incidents (plan, roles)"
+A.5.25,Deciding whether a security event is an incident
+A.5.26,Responding to security incidents
+A.5.27,Lessons learned after incidents
+A.5.28,Keeping evidence after an incident
+A.5.29,Keeping security in place during a crisis or outage
+A.5.30,IT ready to keep the business running after a disruption
+A.5.31,"Knowing the laws, regulations and contract terms that apply"
+A.5.34,Protecting personal data and privacy (GDPR)
+A.5.35,Independent review or audit of security
+A.5.36,Checking that security policies and rules are followed
+A.5.37,Written procedures for running systems
+A.6.1,Background checks before hiring
+A.6.2,Security duties written in employment contracts
+A.6.3,Security awareness and training for staff
+A.6.4,Consequences for breaking security rules
+A.6.5,Security duties that continue after someone leaves or changes role
+A.6.8,How staff report security events
+A.7.1,Physical boundaries around sensitive areas
+A.7.2,Controlling who enters buildings and rooms
+A.7.3,Securing offices and rooms
+A.7.4,"Watching premises (alarms, cameras)"
+A.7.5,"Protection against fire, flood and other physical threats"
+A.7.10,"Handling and protecting storage media (USB, disks)"
+A.7.11,"Power, cooling and other utilities"
+A.7.14,Wiping or destroying equipment before disposal or reuse
+A.8.1,"Securing laptops, phones and other user devices"
+A.8.2,Limiting and controlling admin rights
+A.8.3,Restricting access to data to the people who need it
+A.8.5,"Strong login methods (MFA, passwords, keys)"
+A.8.6,Making sure systems have enough capacity
+A.8.7,Protection against malware
+A.8.8,Finding and fixing technical vulnerabilities (patching)
+A.8.9,"Secure, documented system configurations"
+A.8.10,Deleting data when it is no longer needed
+A.8.11,Hiding or anonymising sensitive data (masking)
+A.8.13,Backups and restore tests
+A.8.14,Redundant systems to avoid a single point of failure
+A.8.15,Recording events in logs
+A.8.16,Watching systems and networks for unusual activity
+A.8.19,Controlling software installed on production systems
+A.8.20,Securing networks
+A.8.21,"Security of network services (firewalls, VPN, providers)"
+A.8.22,Separating networks into zones
+A.8.23,Filtering access to websites
+A.8.24,Using encryption and managing keys
+A.8.25,Security built into every step of development
+A.8.26,Security requirements for applications
+A.8.27,Secure design principles for systems
+A.8.28,Writing secure code
+A.8.29,Security testing before release
+A.8.31,"Keeping development, test and production apart"
+A.8.32,Controlling changes to systems
+A.8 (technological controls),Technical security measures as a whole

@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.6.3 Security awareness and training for staff
+Customers ask about: security awareness training; phishing training; staff education; training completion
+Status: In progress
+Evidence: Awareness programme running; completion at 82% against a 95% target
+Owner: HR Lead
+Last reviewed: 2027-10-05
+Also answers: NIS2: Art. 20(2); Art. 21(2)(g); SOC 2: CC1.4; CC2.2
+ISO 27001 only partly covers: NIS2 Art. 20(2)

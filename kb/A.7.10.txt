@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.7.10 Handling and protecting storage media (USB, disks)
+Customers ask about: USB and removable media; storage media handling
+Status: Implemented
+Evidence: Storage Media Procedure; USB storage blocked on managed laptops
+Owner: IT Lead
+Last reviewed: 2027-05-17
+Also answers: SOC 2: CC6.7

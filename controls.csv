@@ -1,0 +1,75 @@
+annex_a_control,nis2,dora,soc2,frameworks_covered,partial_or_gap_requirements,status,evidence,owner,last_reviewed
+A.5.1,Art. 20(1); Art. 21(1); Art. 21(2)(a),Art. 5; Art. 6,CC2.2; CC5.3,3,NIS2 Art. 20(1); DORA Art. 5; DORA Art. 6,Implemented,Information Security Policy v1.2 approved by the management board; review date set for every June,Security Officer,2027-06-12
+A.5.2,Art. 20(1),Art. 5,CC1.3,3,NIS2 Art. 20(1); DORA Art. 5,Implemented,Security RACI matrix v1.1 and appointment letter naming the Security Officer,CEO,2027-03-02
+A.5.3,,,CC1.3; CC6.3,1,,Implemented,Segregation of duties matrix; production deploys need a second approver,CTO,2027-06-19
+A.5.4,Art. 20(1),Art. 5,CC1.1; CC1.5,3,NIS2 Art. 20(1); DORA Art. 5; SOC 2 CC1.1,Implemented,Board minutes approving the security strategy and budget; management review minutes,CEO,2027-06-12
+A.5.5,,,CC2.3,1,SOC 2 CC2.3,Implemented,Contact list for authorities (national CSIRT; financial supervisor; data protection authority),Security Officer,2027-04-30
+A.5.6,,Art. 45,CC2.3,2,DORA Art. 45; SOC 2 CC2.3,Implemented,Membership of a fintech threat-sharing group; quarterly threat briefing notes,Security Officer,2027-09-30
+A.5.7,,Art. 45,,1,DORA Art. 45,Implemented,Threat intelligence process; monthly threat summary shared with IT and developers,Security Officer,2027-09-30
+A.5.9,Art. 21(2)(i),Art. 8,,2,DORA Art. 8,Implemented,Asset inventory (CMDB export) with owner and criticality for each asset,IT Lead,2027-09-05
+A.5.10,Art. 21(2)(i),,,1,,Implemented,Acceptable Use Policy signed by all staff at onboarding,HR Lead,2027-03-15
+A.5.12,,Art. 8,C1.1,2,DORA Art. 8,Implemented,Information Classification Standard v1.0 (4 levels) and labelling guide,Security Officer,2027-04-18
+A.5.13,,,C1.1,1,,Implemented,Labelling rules in the classification guide; document templates carry the label,Security Officer,2027-04-18
+A.5.14,Art. 21(2)(j),,CC2.3; CC6.7,2,NIS2 Art. 21(2)(j); SOC 2 CC2.3,Implemented,Information Transfer Procedure; TLS 1.2+ enforced on all customer-facing endpoints,IT Lead,2027-05-20
+A.5.15,Art. 21(2)(i),Art. 9,CC6.1,3,,Implemented,Access Control Policy v1.1 (least privilege; role-based access),Security Officer,2027-05-02
+A.5.16,,,CC6.2,1,,Implemented,Identity lifecycle in the identity provider; one named account per person,IT Lead,2027-06-01
+A.5.18,Art. 21(2)(i),,CC6.2; CC6.3,2,,Implemented,Joiner-mover-leaver procedure; quarterly access review reports (last: Q3 2027),IT Lead,2027-10-03
+A.5.19,Art. 21(2)(d),Art. 28,CC9.2,3,DORA Art. 28,Implemented,Supplier Security Policy with tiering by critical or important function,Procurement Lead,2027-02-14
+A.5.20,Art. 21(2)(d); Art. 21(2)(e),Art. 28; Art. 30,CC9.2,3,NIS2 Art. 21(2)(e); DORA Art. 28; DORA Art. 30,Implemented,Security addendum template (audit rights; breach notice within 24h; exit clauses) signed with all tier-1 suppliers,Legal Counsel,2027-07-09
+A.5.21,Art. 21(2)(d),Art. 28,CC9.2,3,DORA Art. 28,Implemented,Cloud and SaaS supplier review checklist; SOC 2 reports reviewed for tier-1 suppliers,Security Officer,2027-08-21
+A.5.22,Art. 21(2)(d),Art. 28,CC9.2,3,DORA Art. 28,Implemented,Supplier monitoring register with yearly reassessment dates,Procurement Lead,2027-09-15
+A.5.23,Art. 21(2)(d),Art. 28; Art. 30,,2,DORA Art. 28; DORA Art. 30,In progress,Cloud Use Standard approved; exit plan for the main cloud provider drafted but not yet tested,IT Lead,2027-10-10
+A.5.24,Art. 21(2)(b); Art. 23(1)-(4),Art. 17; Art. 19,CC7.4,3,NIS2 Art. 21(2)(b); NIS2 Art. 23(1)-(4); DORA Art. 19,Implemented,Incident Management Procedure v1.1 with roles and severity levels,Security Officer,2027-04-30
+A.5.25,Art. 21(2)(b),Art. 17; Art. 18,CC7.3,3,NIS2 Art. 21(2)(b); DORA Art. 18,Implemented,Incident triage matrix; severity criteria aligned with DORA major-incident thresholds,Security Officer,2027-04-30
+A.5.26,Art. 21(2)(b); Art. 23(1)-(4),Art. 17; Art. 19,CC7.4; CC7.5,3,NIS2 Art. 21(2)(b); NIS2 Art. 23(1)-(4); DORA Art. 19,Implemented,Incident response playbooks (ransomware; account takeover; data leak),Security Officer,2027-05-28
+A.5.27,Art. 21(2)(b),Art. 13-14; Art. 17,CC7.4,3,NIS2 Art. 21(2)(b); DORA Art. 13-14,Implemented,Post-incident review template; lessons-learned log,Security Officer,2027-08-02
+A.5.28,Art. 21(2)(b),Art. 17,CC7.4,3,NIS2 Art. 21(2)(b),In progress,Evidence collection guide written; forensic tooling not yet selected,Security Officer,2027-09-01
+A.5.29,Art. 21(2)(c); Art. 21(2)(j),Art. 11; Art. 13-14,CC7.5; CC9.1,3,NIS2 Art. 21(2)(c); NIS2 Art. 21(2)(j); DORA Art. 11; DORA Art. 13-14; SOC 2 CC9.1,Implemented,Business Continuity Plan covering security during disruption,COO,2027-06-25
+A.5.30,Art. 21(2)(c),Art. 11,CC9.1; A1.3,3,NIS2 Art. 21(2)(c); DORA Art. 11; SOC 2 CC9.1,In progress,ICT continuity plan with RTO and RPO per service; first failover test planned for Q1 2028,IT Lead,2027-10-20
+A.5.31,Art. 23(1)-(4); Art. 21 + national law,Art. 19,,2,NIS2 Art. 23(1)-(4); NIS2 Art. 21 + national law; DORA Art. 19,Implemented,Register of legal and regulatory requirements (DORA; GDPR; PSD2) reviewed by Legal,Legal Counsel,2027-05-11
+A.5.34,,,P1-P8,1,SOC 2 P1-P8,Implemented,Privacy notice; records of processing; DPIA for the payment API,Data Protection Officer,2027-05-11
+A.5.35,Art. 21(2)(f),Art. 24-25,CC4.1,3,DORA Art. 24-25,Implemented,Internal audit report 2027 by an independent consultant,CEO,2027-09-22
+A.5.36,Art. 21(2)(f),,CC4.1,2,,Implemented,Monthly compliance checks against policies; results in management review,Security Officer,2027-10-01
+A.5.37,,,CC5.3,1,,Implemented,Documented operating procedures for backups; deployments and on-call,IT Lead,2027-08-16
+A.6.1,Art. 21(2)(i),,CC1.4,2,,Implemented,Background check procedure for new hires (proportionate to role),HR Lead,2027-03-15
+A.6.2,Art. 21(2)(i),,CC1.4,2,,Implemented,Employment contract security clauses and confidentiality agreement,HR Lead,2027-03-15
+A.6.3,Art. 20(2); Art. 21(2)(g),,CC1.4; CC2.2,2,NIS2 Art. 20(2),In progress,Awareness programme running; completion at 82% against a 95% target,HR Lead,2027-10-05
+A.6.4,,,CC1.1; CC1.5,1,SOC 2 CC1.1,Implemented,Disciplinary process for security breaches in the staff handbook,HR Lead,2027-03-15
+A.6.5,Art. 21(2)(i),,,1,,Implemented,Offboarding checklist covering access removal and return of equipment,HR Lead,2027-10-03
+A.6.8,Art. 21(2)(b),Art. 17,CC2.2,3,NIS2 Art. 21(2)(b),Implemented,Security event reporting channel (email alias and chat channel) announced to all staff,Security Officer,2027-04-30
+A.7.1,,,CC6.4,1,,Implemented,Office badge access; data-centre perimeter inherited from the cloud provider (SOC 2 report reviewed),IT Lead,2027-08-21
+A.7.2,,,CC6.4,1,,Implemented,Badge entry logs; visitor sign-in and escort rule,Office Manager,2027-07-20
+A.7.3,,,CC6.4,1,,Implemented,Server room removed; office holds no production systems,IT Lead,2027-07-20
+A.7.4,,,CC6.4,1,,Implemented,Office alarm and CCTV at entrances; cloud data-centre monitoring inherited from the provider,Office Manager,2027-07-20
+A.7.5,,,A1.2,1,,Implemented,Cloud provider multi-zone hosting for environmental threats (provider SOC 2 report),IT Lead,2027-08-21
+A.7.10,,,CC6.7,1,,Implemented,Storage Media Procedure; USB storage blocked on managed laptops,IT Lead,2027-05-17
+A.7.11,,,A1.2,1,,Implemented,Office UPS for network equipment; supporting utilities in data centres inherited from the provider,IT Lead,2027-08-21
+A.7.14,,,CC6.5; C1.2,1,,Implemented,Device wipe procedure and disposal certificates from the recycling supplier,IT Lead,2027-09-12
+A.8.1,Art. 21(2)(g),,,1,,Implemented,Laptop management: disk encryption; screen lock and remote wipe enforced,IT Lead,2027-07-14
+A.8.2,Art. 21(2)(i),Art. 9,CC6.1; CC6.3,3,,Implemented,Privileged access register; admin accounts separate from daily accounts,IT Lead,2027-08-11
+A.8.3,,,CC6.1,1,,Implemented,Access to customer data limited by role in the payment platform; access logged,CTO,2027-08-11
+A.8.5,Art. 21(2)(j),Art. 9,CC6.1,3,NIS2 Art. 21(2)(j),Implemented,MFA enforced through the identity provider for all staff and admin access,IT Lead,2027-06-01
+A.8.6,,,A1.1,1,,Implemented,Capacity monitoring dashboards with alerts on CPU; memory and storage,IT Lead,2027-07-01
+A.8.7,Art. 21(2)(g),,CC6.8,2,,Implemented,Endpoint protection deployed on all laptops; managed centrally,IT Lead,2027-07-14
+A.8.8,Art. 21(2)(e),Art. 9; Art. 24-25,CC7.1,3,NIS2 Art. 21(2)(e); DORA Art. 24-25,Implemented,Vulnerability Management Procedure with fix deadlines by severity; weekly scan reports,Security Officer,2027-10-12
+A.8.9,Art. 21(2)(g),,CC7.1,2,,Implemented,Configuration baselines for servers and laptops; drift checks monthly,IT Lead,2027-08-30
+A.8.10,,,CC6.5; C1.2,1,,Implemented,Data retention schedule; automated deletion of expired transaction data,Data Protection Officer,2027-06-30
+A.8.11,,,C1.1,1,,In progress,Masking of customer data in the staging environment covers 2 of 3 databases,CTO,2027-10-14
+A.8.13,Art. 21(2)(c),Art. 11; Art. 12,CC7.5; A1.2,3,NIS2 Art. 21(2)(c); DORA Art. 11,Implemented,Backup Policy; daily encrypted backups; quarterly restore test reports,IT Lead,2027-09-28
+A.8.14,Art. 21(2)(c),Art. 11; Art. 12,A1.2,3,NIS2 Art. 21(2)(c); DORA Art. 11,In progress,Second cloud region set up for the payment API; failover not yet tested,IT Lead,2027-10-20
+A.8.15,,Art. 10,CC7.2,2,,Implemented,Central log platform; 12-month retention for security logs,IT Lead,2027-07-01
+A.8.16,,Art. 10,CC7.2,2,,Implemented,Alert rules for suspicious logins and privilege changes; on-call rota,Security Officer,2027-07-01
+A.8.19,Art. 21(2)(g),,CC6.8,2,,Implemented,Software installation restricted to an approved catalogue on managed laptops,IT Lead,2027-05-17
+A.8.20,,Art. 9,CC6.6,2,,Implemented,Network segmentation between production; staging and office networks,IT Lead,2027-06-08
+A.8.21,,,CC6.6,1,,Implemented,Network service security: managed firewall rules reviewed quarterly,IT Lead,2027-09-29
+A.8.22,,,CC6.6,1,,Implemented,Network segmentation (see A.8.20); separate VPC per environment,IT Lead,2027-06-08
+A.8.23,,,CC6.6,1,,Implemented,DNS filtering on managed laptops; malicious category blocking,IT Lead,2027-05-17
+A.8.24,Art. 21(2)(h),Art. 9,CC6.1; CC6.7,3,,Implemented,Cryptography Standard; data encrypted at rest (AES-256) and in transit (TLS 1.2+),Security Officer,2027-05-20
+A.8.25,Art. 21(2)(e),,CC8.1,2,NIS2 Art. 21(2)(e),Implemented,Secure Development Policy covering the whole development lifecycle,CTO,2027-04-22
+A.8.26,Art. 21(2)(e),,,1,NIS2 Art. 21(2)(e),Implemented,Security requirements checklist in every new feature ticket,CTO,2027-06-19
+A.8.27,Art. 21(2)(e),,CC8.1,2,NIS2 Art. 21(2)(e),Implemented,Architecture review checklist for new services,CTO,2027-06-19
+A.8.28,Art. 21(2)(e),,PI1.1-PI1.5,2,NIS2 Art. 21(2)(e); SOC 2 PI1.1-PI1.5,Missing,No secure coding standard yet; planned with the developer training in 2028,CTO,
+A.8.29,Art. 21(2)(e),Art. 24-25; Art. 26-27,CC8.1; PI1.1-PI1.5,3,NIS2 Art. 21(2)(e); DORA Art. 24-25; DORA Art. 26-27; SOC 2 PI1.1-PI1.5,Implemented,CI pipeline security gates (SAST; dependency scan; secret scan); yearly penetration test,CTO,2027-09-09
+A.8.31,,,CC8.1,1,,Implemented,Separate development; staging and production environments with separate accounts,CTO,2027-06-08
+A.8.32,Art. 21(2)(e),Art. 9,CC8.1,3,NIS2 Art. 21(2)(e),Implemented,Change Management Procedure; changes approved in the ticketing tool,CTO,2027-08-16
+A.8 (technological controls),,,CC5.2,1,,Implemented,Technological controls A.8.1 to A.8.34 tracked in the Statement of Applicability v1.3,Security Officer,2027-06-12

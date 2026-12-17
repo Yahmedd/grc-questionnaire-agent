@@ -1,0 +1,9 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.5.26 Responding to security incidents
+Customers ask about: handling a breach; incident response playbooks; containing and recovering from attacks
+Status: Implemented
+Evidence: Incident response playbooks (ransomware; account takeover; data leak)
+Owner: Security Officer
+Last reviewed: 2027-05-28
+Also answers: NIS2: Art. 21(2)(b); Art. 23(1)-(4); DORA: Art. 17; Art. 19; SOC 2: CC7.4; CC7.5
+ISO 27001 only partly covers: NIS2 Art. 21(2)(b); NIS2 Art. 23(1)-(4); DORA Art. 19

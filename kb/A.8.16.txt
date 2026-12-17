@@ -1,0 +1,8 @@
+Company: Velmora Payments (fictional)
+Control: ISO/IEC 27001:2022 A.8.16 Watching systems and networks for unusual activity
+Customers ask about: security monitoring; alerting on suspicious activity; SOC or on-call
+Status: Implemented
+Evidence: Alert rules for suspicious logins and privilege changes; on-call rota
+Owner: Security Officer
+Last reviewed: 2027-07-01
+Also answers: DORA: Art. 10; SOC 2: CC7.2
