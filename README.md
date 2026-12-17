@@ -61,3 +61,9 @@ Writes `controls.csv`: Annex A control, the NIS2, DORA and SOC 2 requirements it
 ## How it was built
 
 Built with Claude Code as a coding assistant. The design, GRC method, test sets and evaluation are mine.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free for learning, research and personal use. Commercial use (consulting work for clients, inclusion in a paid product or service) needs my written permission: contact me through [ahmedmejbri.me](https://ahmedmejbri.me).
+
+The framework mappings describe public regulations (NIS2, DORA) and summarise ISO/IEC 27001, ISO/IEC 42001 and SOC 2 in my own words; those standards themselves belong to their publishers.
